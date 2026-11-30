@@ -36,6 +36,7 @@ Each tool has its own repository, named `<family>-<tool>`.
 - `kanata`: keyboard remapping configs for the laptop keyboard, Magic Keyboard and MX Master mouse, with hyprkan per-app layers.
 - `claude-skills`: personal Claude Code skills, including the keyboard shortcut catalog.
 - `cc-picker`: checklist window that Claude Code opens to collect ticks, comments and live rounds of new options, inside the kitty tab it runs in.
+- `cc-session-colors`: gives each Claude Code session in kitty its own color, in the kitty tab bar and in Claude Code's status line, so parallel sessions are told apart at a glance.
 
 ## Browser extensions
 
